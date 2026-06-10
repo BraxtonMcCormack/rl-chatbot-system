@@ -26,8 +26,7 @@ Q-Table Update → State Transition → Response Generation
 
 ## Comparison to Modern Transformer Models
 
-
-This chatbot uses old-school machine learning (decision trees and Q-learning) instead of modern methods used by commercial models. The main difference: mine is simple and you can see exactly how it works - it matches your text to one of 30 trained phrases and picks a pre-written response based on what it learned. It trains in 30 seconds on any laptop and the whole thing is tiny. My project shows how chatbots worked before transformers took over, which is useful for learning the basics but nobody would dothis anymore.
+Unlike transformer-based models that rely on massive datasets and GPU-intensive training, this system is fully interpretable — every decision the agent makes can be traced through the Q-table and decision tree. It trains in under 30 seconds on any laptop with no GPU required. This makes it a strong demonstration of core ML and RL concepts: state-action spaces, reward shaping, exploration vs. exploitation, and feature extraction with TF-IDF — all of which remain foundational to modern AI systems.
 
 ## Quick Start
 
@@ -89,4 +88,4 @@ MIT License - free to use for learning and experimentation.
 
 ---
 
-**Note:** This is an educational project demonstrating traditional ML in conversational AI. For production chatbots don't do it like this.
+*Built as a hands-on exploration of reinforcement learning and NLP fundamentals in conversational AI.*
